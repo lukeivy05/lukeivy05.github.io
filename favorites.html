@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luke Ivy - Favorites</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!--
+    Hidden SVG block — hero tritone filter (palette: shadow #002204, midtone #006e1c, highlight #98f994).
+  -->
+  <svg class="defs-only" style="position:absolute;width:0;height:0;" aria-hidden="true">
+    <filter id="hero-tritone" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix"
+        values=".33 .33 .33 0 0
+                .33 .33 .33 0 0
+                .33 .33 .33 0 0
+                 0   0   0  1 0">
+      </feColorMatrix>
+      <feComponentTransfer color-interpolation-filters="sRGB">
+        <feFuncR type="table" tableValues="0.00 0.00 0.60"></feFuncR>
+        <feFuncG type="table" tableValues="0.13 0.43 0.98"></feFuncG>
+        <feFuncB type="table" tableValues="0.02 0.11 0.58"></feFuncB>
+      </feComponentTransfer>
+    </filter>
+  </svg>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <img src="floral-tranquility-Gemini_Generated_Image_l45ocl45ocl45ocl.png" alt="Nāpali Coast Graphic">
+    <div class="hero-overlay">
+      <h1>Luke Ivy</h1>
+      <p>Economics &bull; UC Riverside</p>
+    </div>
+  </section>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="academics.html">Academics</a>
+    <a href="favorites.html" class="current">Favorites</a>
+    <a href="personal.html">Personal</a>
+  </nav>
+
+  <main>
+
+    <!-- ========== Three Favorite Places ========== -->
+    <section>
+      <h2>Three Favorite Places</h2>
+      <div class="cards-container">
+
+        <div class="card">
+          <img src="favorite-place-1.jpeg" alt="SoFi Stadium on a gameday">
+          <div class="card-body">
+            <h4>SoFi Stadium</h4>
+            <p>SoFi Stadium is based in Inglewood and is primarily featured as 
+            the home stadium for both the Los Angeles Rams and Chargers. It is 
+            also known to hold a variety of events like concerts from some of 
+            the most notable musicians in the world. Off the top of my head this 
+            includes SZA, Chris Brown, and Usher. Personally it holds importance
+            to me since my dad is a Rams fan. Whenever we go to this stadium 
+            to watch games it is always a good time. To read more regarding the 
+            stadium, press on the link provided: <a href="https://www.sofistadium.com/stadium">SoFi Stadium: Official Site</a>.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="favorite-place-2.jpeg" alt="A quiet San Diego beach">
+          <div class="card-body">
+            <h4>Encinitas, California</h4>
+            <p>Some of my favorite memories stem from my time at a beach located 
+            right by Encinitas, CA. Though I can't tell you exactly which beach that 
+            is, its clear waters and lack of people has made it my favorite beach 
+            to go to by far. Oftentimes I go with my girlfriend, and we've taken 
+            many trips there. You can learn more about the many beaches San Diego 
+            has to offer with the link provided: <a href="https://www.sandiego.org/beaches-neighborhoods/beaches/encinitas-beaches">San Diego: Encinitas Beaches</a>.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="favorite-place-3.jpeg" alt="A busy narrow street in Athens.">
+          <div class="card-body">
+            <h4>Athens, Greece</h4>
+            <p>I've visited many places during our summer family vacations, but 
+            none of them stuck with me quite like Greece. Its beautiful culture 
+            and welcoming people made an impact on me. Pair that with their 
+            breathtaking architecture and my love for an authentic gyros, and you 
+            have one of my favorite places in the world. To learn more about Athens,
+            the history-rich capital of Greece, click the link provided: <a href="https://www.visitgreece.gr/en/mainland/attica/athens">Visit Greece: Athens</a>.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== Favorite Movies ========== -->
+    <section>
+      <h2>Favorite Movies</h2>
+      <p>Here's a list of my favorite movies.</p>
+      <ol>
+        <li><a href="https://www.imdb.com/title/tt0086250/" target="_blank"><i>Scarface</i></a> (1983). I vividly remember watching Scarface in Scotland.</li>
+        <li><a href="https://www.imdb.com/title/tt33764258/" target="_blank"><i>The Odyssey</i></a> (2026). The ending scene had me hyped in the theatre.</li>
+        <li><a href="https://www.imdb.com/title/tt0829482/" target="_blank"><i>Superbad</i></a> (2007). My favorite scene is where he can't stop drawing dicks.</li>
+        <li><a href="https://www.imdb.com/title/tt3915174/" target="_blank"><i>Puss in Boots: The Last Wish</i></a> (2022). This movie is a rollercoaster of emotions for me.</li>
+        <li><a href="https://www.imdb.com/title/tt0449088/" target="_blank"><i>Pirates of the Caribbean: At World's End</i></a> (2007). Davy Jones may just be my favorite cinematic villain.</li>
+      </ol>
+    </section>
+
+    <!-- ========== On the Turntable ========== -->
+    <section>
+      <h2>On the Turntable</h2>
+      <p>A mix of hip-hop, classic rock, and metal that has followed me from childhood to now.</p>
+      <ol>
+        <li><a href="https://open.spotify.com/album/7gGJ9rNtigRF53dsFo48Wp?autoplay=true" target="_blank"><i>Welcome to O'Block</i></a> &mdash; King Von (2020). 
+        The majority of my time during quarantine was spent playing video games and listening to this album.</li>
+        <li><a href="https://open.spotify.com/album/1bt6q2SruMsBtcerNVtpZB" target="_blank"><i>Rumours</i></a> &mdash; Fleetwood Mac (1977). 
+        My mom's and my favorite album when I was a kid.</li>
+        <li><a href="https://open.spotify.com/album/2Kh43m04B1UkVcpcRa1Zug" target="_blank"><i>Metallica</i></a> &mdash; Metallica (1991). 
+        Only album that rivals Welcome to O'Block, very few skips for me.</li>
+        <li><a href="https://open.spotify.com/album/1XKOXluL7TbCpPVsX4dqXv" target="_blank"><i>Dum and Dummer 2</i></a> &mdash; Key Glock and Young Dolph (2021). 
+        Key Glock and Young Dolph may just be my favorite collab artists, and this album features their best work.</li>
+        <li><a href="https://open.spotify.com/album/4Gfnly5CzMJQqkUFfoHaP3" target="_blank"><i>Meteora</i></a> &mdash; Linkin Park (2003). 
+        Least favorite of the bunch, carried heavily by 3 amazing songs.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-contact">
+        <p><i class="fas fa-envelope"></i> Email: <a href="mailto:livy002@ucr.edu">livy002@ucr.edu</a></p>
+        <p><i class="fas fa-phone"></i> Phone: <a href="tel:+17605744540">(760) 574-4540</a></p>
+      </div>
+      <div class="footer-social">
+        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+      </div>
+      <div class="footer-copyright">
+        <p>&copy; 2026 Luke Ivy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

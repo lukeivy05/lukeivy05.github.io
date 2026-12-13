@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luke Ivy - Personal</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!--
+    Hidden SVG block — one hero-tritone filter (banner) and three duotone filters
+    (Three Musts cards). Palette stops, normalized (hex / 255):
+      tritone   shadow #002204, midtone #006e1c, highlight #98f994
+      primary   #98f994 (mint)   secondary #6fe0cf (teal)   tertiary #ffdbd0 (peach)
+  -->
+  <svg class="defs-only" style="position:absolute;width:0;height:0;" aria-hidden="true">
+    <filter id="hero-tritone" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix"
+        values=".33 .33 .33 0 0
+                .33 .33 .33 0 0
+                .33 .33 .33 0 0
+                 0   0   0  1 0">
+      </feColorMatrix>
+      <feComponentTransfer color-interpolation-filters="sRGB">
+        <feFuncR type="table" tableValues="0.00 0.00 0.60"></feFuncR>
+        <feFuncG type="table" tableValues="0.13 0.43 0.98"></feFuncG>
+        <feFuncB type="table" tableValues="0.02 0.11 0.58"></feFuncB>
+      </feComponentTransfer>
+    </filter>
+    <filter id="duotone-primary" color-interpolation-filters="sRGB" x="0" y="0" height="100%" width="100%">
+      <feColorMatrix type="matrix"
+        values=".33 .33 .33 0 0
+                .33 .33 .33 0 0
+                .33 .33 .33 0 0
+                 0   0   0  1 0">
+      </feColorMatrix>
+      <feComponentTransfer color-interpolation-filters="sRGB">
+        <feFuncR type="table" tableValues="0.00 0.60"></feFuncR>
+        <feFuncG type="table" tableValues="0.00 0.98"></feFuncG>
+        <feFuncB type="table" tableValues="0.00 0.58"></feFuncB>
+      </feComponentTransfer>
+    </filter>
+    <filter id="duotone-secondary" color-interpolation-filters="sRGB" x="0" y="0" height="100%" width="100%">
+      <feColorMatrix type="matrix"
+        values=".33 .33 .33 0 0
+                .33 .33 .33 0 0
+                .33 .33 .33 0 0
+                 0   0   0  1 0">
+      </feColorMatrix>
+      <feComponentTransfer color-interpolation-filters="sRGB">
+        <feFuncR type="table" tableValues="0.00 0.44"></feFuncR>
+        <feFuncG type="table" tableValues="0.00 0.88"></feFuncG>
+        <feFuncB type="table" tableValues="0.00 0.81"></feFuncB>
+      </feComponentTransfer>
+    </filter>
+    <filter id="duotone-tertiary" color-interpolation-filters="sRGB" x="0" y="0" height="100%" width="100%">
+      <feColorMatrix type="matrix"
+        values=".33 .33 .33 0 0
+                .33 .33 .33 0 0
+                .33 .33 .33 0 0
+                 0   0   0  1 0">
+      </feColorMatrix>
+      <feComponentTransfer color-interpolation-filters="sRGB">
+        <feFuncR type="table" tableValues="0.00 1.00"></feFuncR>
+        <feFuncG type="table" tableValues="0.00 0.86"></feFuncG>
+        <feFuncB type="table" tableValues="0.00 0.82"></feFuncB>
+      </feComponentTransfer>
+    </filter>
+  </svg>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <img src="floral-tranquility-Gemini_Generated_Image_l45ocl45ocl45ocl.png" alt="Nāpali Coast Graphic">
+    <div class="hero-overlay">
+      <h1>Luke Ivy</h1>
+      <p>Economics &bull; UC Riverside</p>
+    </div>
+  </section>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="academics.html">Academics</a>
+    <a href="favorites.html">Favorites</a>
+    <a href="personal.html" class="current">Personal</a>
+  </nav>
+
+  <main>
+
+    <!-- ========== Three Musts ========== -->
+    <section>
+      <h2>Three Musts</h2>
+      <div class="cards-container">
+
+        <div class="card">
+          <img src="must-1.png" alt="Stone Carving of Sisyphus" class="duotone-primary">
+          <div class="card-body">
+            <h4>Work Ethic</h4>
+            <p>One of the most important things to me and the people I surround 
+            myself with is work ethic. Some people may have different definitions 
+            of the principle, but for me it's a mix of two vital things. Giving 
+            everything you have in every facet of life, and having priorities that 
+            benefit both you and the people around you. For me it goes 
+            school, work, athletics, then leisure. This means every time I'm in 
+            class, working a shift, or exercising, I'm giving it everything I 
+            have. I learned this from the role models in my family. Living 
+            a lifestyle like this has proven both gratifying and beneficial.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="must-2.png" alt="Reserved Parking for Someone Else" class="duotone-secondary">
+          <div class="card-body">
+            <h4>Selflessness</h4>
+            <p>Oftentimes in life there's so many pressures and responsibilities 
+            that cause you to worry solely about yourself. Due to this people
+            have the tendency to close themselves off, sometimes at the expense 
+            of other people's well being. I find that when you try to live a life 
+            of selflessness you not only make other people's lives better, but 
+            you surprisingly feel better yourself.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="must-3.png" alt="Artwork illustrating the principle of laughter" class="duotone-tertiary">
+          <div class="card-body">
+            <h4>Laugh</h4>
+            <p>I'm sure there is a proper word for this principle, but I'm not 
+            entirely sure what that would be. While the terminology could be better,
+            it's a principle that I try my best to live by, just as the other two 
+            are. In life everything is always serious, and the older you get the 
+            higher the stakes appear. It gets to the point that every day you 
+            have people relying on your income and availability. If you try your 
+            best to not only laugh but make people laugh, then everything doesn't 
+            seem as high stakes. Stress kills, and humor is a good way to mitigate 
+            it.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== Goals ========== -->
+    <section>
+      <h2>Goals</h2>
+      <p>My professional goals are very materialistic. I want a boat. I want a 
+      beautiful house that I drive home to in my classic car. I want to give my 
+      wife the freedom to work as a preference as opposed to an obligation. Ideally 
+      I make this money in a manner in which I can take pride in, but beggars can't 
+      be choosers. Listed below are the goals I need to achieve this.</p>
+      <ol>
+        <li class="one-a">Get an internship lined up for me after I graduate.</li>
+        <li class="one-b-indented ">Pursue a master's degree if rejected from 
+        all internships.</li>
+        <li value="2">Get a high paying job.</li>
+        <li>Marry my girlfriend.</li>
+        <li>Buy a house.</li>
+        <li>Have kids.</li>
+        <li>Pursue goals in my bucket list (shown below).</li>
+      </ol>
+    </section>
+
+    <!-- ========== Bucket List ========== -->
+    <section>
+      <h2>Bucket List</h2>
+      <p>The term bucket list represents life goals you hope to achieve before 
+      death. As I see it, once I'm dead these experiences won't matter, what good 
+      are memories if there is no brain to recall them. With that being said, I 
+      hope to achieve my goals before I have kids, worst case grandkids. That way 
+      I have people to share them with.</p>
+      <ul class="custom-bullets">
+        <li>Visit all 32 NFL Stadiums</li>
+        <li>Build my dream man cave/game room.</li>
+        <li>Visit Brazil on a vacation</li>
+        <li>Become a season ticket holder for the New York Giants</li>
+        <li>Buy a second home in Kauai.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-contact">
+        <p><i class="fas fa-envelope"></i> Email: <a href="mailto:livy002@ucr.edu">livy002@ucr.edu</a></p>
+        <p><i class="fas fa-phone"></i> Phone: <a href="tel:+17605744540">(760) 574-4540</a></p>
+      </div>
+      <div class="footer-social">
+        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+      </div>
+      <div class="footer-copyright">
+        <p>&copy; 2026 Luke Ivy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
